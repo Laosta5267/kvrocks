@@ -1,4 +1,4 @@
-{
+{"ghcr.io/devcontainers-extra/features/cyclonedx-cli:1": {}
   "build": {
     "dockerfile": "Dockerfile"
   }
